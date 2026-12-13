@@ -169,6 +169,12 @@ strong { font-weight: 700; }
   margin: 24px 0 26px;
 }
 
+.hero .status {
+  max-width: 620px; margin: -8px 0 26px;
+  font-size: 14px; line-height: 1.6;
+}
+.hero .status strong { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: 0.08em; }
+
 .btn {
   display: inline-block;
   font-family: var(--display);
